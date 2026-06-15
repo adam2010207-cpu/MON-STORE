@@ -1,0 +1,315 @@
+/* ========================================== */
+/* تنسيقات عامة وإعادة ضبط (ستايل سترايكر الاحترافي) */
+/* ========================================== */
+* { 
+    box-sizing: border-box; 
+    margin: 0; 
+    padding: 0; 
+}
+
+body { 
+    font-family: 'Segoe UI', Tahoma, sans-serif; 
+    background-color: #111111; /* الأسود الداكن الفخم الخاص بمتجرك */
+    color: #ffffff; 
+    padding-top: 10px; 
+    font-size: 16px; 
+}
+
+/* ========================================== */
+/* تنسيقات الهيدر المائل المنساب              */
+/* ========================================== */
+.header-center-box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin: 15px auto;
+    width: fit-content;
+    cursor: pointer;
+    transform: skewX(-10deg);
+    padding: 10px 25px;
+    border-bottom: 3px solid #ffffff;
+}
+
+.logo-box img {
+    width: 60px;
+    height: 60px;
+    border-radius: 10px;
+}
+
+.brand-title {
+    background: #ffffff;
+    font-size: 24px;
+    font-weight: 900;
+    line-height: 1;
+    color: #000000;
+    transform: skewX(-10deg);
+    text-align: left;
+}
+
+/* ========================================== */
+/* 📱 شبكة المنتجات (اثنينات كبار وواضحين جداً على الموبايل) */
+/* ========================================== */
+.products-grid { 
+    display: flex; 
+    justify-content: flex-start; 
+    gap: 10px;          /* مسافة مدروسة بين الكروت لمنع العصر */
+    flex-wrap: wrap; 
+    padding: 0 10px;    /* هوامش الشاشة الجانبية */
+    width: 100%;
+}
+
+.product-card { 
+    background-color: #1a1a1a;    /* لون الكارت الداكن */
+    border: 1px solid #2d2d2d;    /* حواف كروت سترايكر الناعمة */
+    border-radius: 12px;          
+    flex: 0 0 calc(50% - 5px);    /* الحسبة السحرية عشان يطلعوا كارتين في السطر بالظبط */
+    max-width: calc(50% - 5px);
+    padding: 12px;                /* مسافة داخلية مريحة للعناصر */
+    text-align: center; 
+    cursor: pointer;
+    transition: 0.3s;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+/* ضبط حجم وتناسب صورة المنتج ليكون كبير ومريح للعين */
+.shirt-img { 
+    width: 100%; 
+    height: auto; 
+    aspect-ratio: 1/1; 
+    object-fit: cover; 
+    border-radius: 8px; 
+}
+
+/* اسم المنتج - خط واضح وحجم ممتاز مش محتاج زوم */
+.product-card h3, .product-card .product-title {
+    font-size: 15px;              
+    margin: 10px 0 4px 0;
+    font-weight: 600;
+    line-height: 1.4;
+    color: #ffffff;
+}
+
+/* كلمة متوفر الآن باللون الأخضر الفوسفوري المميز */
+.product-card .availability {
+    font-size: 12px;
+    color: #00e676;               
+    margin-bottom: 6px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+}
+
+/* تفاصيل الأسعار على طريقة سترايكر */
+.product-card .old-price {
+    font-size: 12px;
+    color: #777777;
+    text-decoration: line-through;
+    margin-bottom: 2px;
+}
+
+.product-card .price {
+    font-size: 16px; 
+    font-weight: bold;
+    color: #ffffff; 
+}
+
+/* زر عرض التفاصيل الأخضر الأنيق تحت كل كارت */
+.product-card button.view-details-btn {
+    font-size: 14px;
+    padding: 10px;
+    font-weight: bold;
+    width: 100%;
+    border-radius: 8px;
+    margin-top: 8px;
+    background: #00e676;
+    color: #000000;
+    border: none;
+    cursor: pointer;
+}
+
+/* ========================================== */
+/* تنسيقات صفحة التفاصيل الأساسية             */
+/* ========================================== */
+#details-page { 
+    max-width: 600px; 
+    margin: 20px auto; 
+    padding: 30px 20px; 
+    background-color: #000000; 
+    border: 2px solid #ffffff; 
+    border-radius: 20px; 
+    text-align: center; 
+    width: 95%; 
+}
+
+#details-page .details-title { 
+    font-size: 28px; 
+    margin: 20px 0; 
+    font-weight: bold;
+    color: #ffffff;
+}
+
+.slider-wrapper { 
+    display: flex; 
+    gap: 14px; 
+    justify-content: center; 
+    margin-bottom: 25px; 
+}
+
+/* ✨ سحر البرواز الأبيض اللامع والمتحرك (Glow Effect) حوالين الصور ✨ */
+.details-img {
+    width: 48%; 
+    height: auto;
+    border-radius: 14px;
+    object-fit: cover;
+    border: 2px solid #ffffff; 
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.8), 
+                0 0 15px rgba(255, 255, 255, 0.4), 
+                0 0 25px rgba(255, 255, 255, 0.2);
+    animation: whiteGlow 2s infinite alternate ease-in-out;
+}
+
+@keyframes whiteGlow {
+    0% {
+        box-shadow: 0 0 8px rgba(255, 255, 255, 0.3), 
+                    0 0 15px rgba(255, 255, 255, 0.15), 
+                    0 0 20px rgba(255, 255, 255, 0.05);
+        border-color: #e0e0e0;
+    }
+    100% {
+        box-shadow: 0 0 18px rgba(255, 255, 255, 0.8), 
+                    0 0 30px rgba(255, 255, 255, 0.5), 
+                    0 0 45px rgba(255, 255, 255, 0.3);
+        border-color: #ffffff;
+    }
+}
+
+/* العداد (الكمية) */
+.counter-container { 
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+    gap: 15px; 
+    margin: 25px 0; 
+}
+
+.counter-container button { 
+    padding: 12px 28px; 
+    font-size: 24px; 
+    background: #00e676; 
+    color: #000; 
+    border: none; 
+    border-radius: 10px; 
+    font-weight: 900; 
+    cursor: pointer; 
+}
+
+.counter-container input { 
+    width: 80px; 
+    padding: 10px; 
+    font-size: 24px; 
+    text-align: center; 
+    border-radius: 10px; 
+    border: none; 
+    font-weight: bold; 
+    background-color: #ffffff; 
+    color: #000000; 
+}
+
+/* أزرار اختيار المقاسات لتكون كبيرة وواضحة جداً للضغط */
+.size-option-btn { 
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+    background: #1a1a1a; 
+    border: 1px solid #2d2d2d; 
+    padding: 18px; 
+    margin-bottom: 12px; 
+    border-radius: 12px; 
+    color: white; 
+    cursor: pointer; 
+    width: 100%; 
+    font-size: 16px; 
+    font-weight: 600;
+}
+
+.size-option-btn.selected { 
+    border-color: #00e676; 
+    background: #00e676; 
+    color: #000000; 
+    font-weight: bold; 
+}
+
+/* أزرار الإجراءات الكبيرة في صفحة التفاصيل */
+#details-page .buy-btn { 
+    background: #00e676; 
+    color: #000; 
+    border: none; 
+    padding: 18px 24px; 
+    border-radius: 12px; 
+    font-weight: bold; 
+    cursor: pointer; 
+    width: 100%; 
+    font-size: 20px; 
+    margin-top: 15px; 
+    box-shadow: 0 4px 15px rgba(0, 230, 118, 0.3); 
+}
+
+#details-page .back-btn { 
+    background: #2d2d2d; 
+    color: #fff; 
+    border: none; 
+    padding: 16px 24px; 
+    border-radius: 12px; 
+    cursor: pointer; 
+    margin-top: 12px; 
+    font-size: 18px; 
+    width: 100%; 
+}
+
+/* ========================================== */
+/* 📱 الاستجابة الذكية للموبايل (بدون حواف بيضاء محشورة وعناصر ضخمة) 📱 */
+/* ========================================== */
+@media (max-width: 480px) {
+    #details-page { 
+        width: 100%; 
+        max-width: 100%; 
+        border: none;           /* حذف البرواز الأبيض الخارجي في الموبايل */
+        border-radius: 0px;     /* جعل الصفحة تملأ كامل عرض الموبايل مثل التطبيقات */
+        padding: 15px 12px; 
+        margin: 0 auto;
+    }
+    
+    #details-page .details-title { 
+        font-size: 24px;        
+    }
+
+    .size-option-btn { 
+        padding: 20px;          /* زيادة المساحة لتسهيل اللمس والضغط باليد */
+        font-size: 17px;        /* تكبير حجم الخط */
+    }
+
+    .counter-container button {
+        padding: 15px 35px;     /* أزرار عداد ضخمة وسهلة */
+        font-size: 28px;
+    }
+
+    .counter-container input {
+        width: 90px;
+        font-size: 28px;
+    }
+
+    #details-page .buy-btn { 
+        padding: 20px 24px;     /* زر الشراء كبير وظاهر تحت إيدك مباشرة */
+        font-size: 22px; 
+    }
+
+    #details-page .back-btn {
+        padding: 18px 24px;
+        font-size: 19px;
+    }
+}
